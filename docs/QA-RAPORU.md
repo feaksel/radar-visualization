@@ -15,7 +15,7 @@
 | Üretim derlemesi (`npm run build`) | ✅ başarılı (JS 793,81 kB / gzip 256,22 kB; CSS 82,60 kB / gzip 22,98 kB) | `dist/` |
 | Ses üretimi | ✅ **52/52 sahne**, toplam **2599,8 sn = 43:20**, 96 kbps MP3, ortalama dosya ~0,5 MB | `public/audio/*.mp3`, `manifest.json` |
 | Konsol hataları | ✅ sıfır (QA ve smoke testleri boyunca; tüm ortamlarda) | `console-errors.log` oluşmadı |
-| Canlı yayın | ✅ https://feaksel.github.io/radar-visualization/ (`index.html` ve `audio/manifest.json` HTTP 200) | GitHub Actions run `50170014488` |
+| Canlı yayın | ✅ https://feaksel.github.io/radar-visualization/ (`index.html` ve `audio/manifest.json` HTTP 200; 104/104 smoke testi canlı URL’de geçti) | GitHub Actions run `50173219133` (commit `5bf6e20`) |
 
 > Vite’ın “>500 kB chunk” uyarısı bilinçli kabul edildi: tek sayfalık uygulamada tüm bölüm çizicileri, veri ve KaTeX birlikte yükleniyor.
 
