@@ -73,7 +73,7 @@ Bir radar darbesi havada ışık hızıyla ilerler, bir hedefe çarpar, küçüc
 
 ### Kalite kapıları (definition of done)
 - [x] 12 bölüm, 52 sahne eksiksiz; her sahnenin sesi + kelime zamanlaması var; toplam süre raporlandı.
-- [x] 64/64 sayısal kontrol + 9/9 metin koruması geçiyor.
+- [x] 64/64 sayısal kontrol + 20/20 metin koruması geçiyor.
 - [x] Smoke testleri geliştirme + üretim önizlemesi + canlı GitHub Pages üzerinde geçiyor; konsol hatası yok.
 - [x] 6 lab, 24 quiz, 12 derinleşme, 126 terim, 14 tarihçe durağı çalışıyor.
 - [x] CENK, ÇAFRAD, AKREP ve diğer TR sistemler ayrı sahneler ve ansiklopedi bölümleriyle kapsanmış.

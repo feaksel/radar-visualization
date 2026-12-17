@@ -94,7 +94,7 @@ function scene2(E) {
   shipTop(ctx, cx, cy, 1.05, a, { angle: 0, radar: false });
   // etiketler
   tag(ctx, 102, 270, '360° mekanik dönüş · 30 rpm', { color: '#f5f8fd', bg: 'rgba(7,13,24,0.86)', border: 'rgba(255,255,255,0.16)', size: 10.5, family: 'mono' });
-  tag(ctx, 102, 304, '±100° elektronik sapma (öne bakış)', { color: b, bg: 'rgba(7,13,24,0.86)', border: withAlpha(b, 0.3), size: 10.5, family: 'mono' });
+  tag(ctx, 102, 304, '100° elektronik tarama sektörü (±50°)', { color: b, bg: 'rgba(7,13,24,0.86)', border: withAlpha(b, 0.3), size: 10.5, family: 'mono' });
   tag(ctx, 102, 338, '70° irtifa (izlemede 80°)', { color: a, bg: 'rgba(7,13,24,0.86)', border: withAlpha(a, 0.3), size: 10.5, family: 'mono' });
   text(ctx, 'Hedefler: A uçağı, B seyir füzesi', 102, 590, { size: 11, family: 'mono', color: 'rgba(205,222,244,0.6)' });
   // hedefler

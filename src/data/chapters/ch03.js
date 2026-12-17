@@ -26,7 +26,7 @@ export default {
     {
       id: 'ch03-s4',
       title: 'Darbe Sıkıştırma: Uzun Darbenin Sihri',
-      narration: `Uzun darbe çok enerji taşır ama menzil çözünürlüğü kötüdür; kısa darbe iyi çözünürlük verir ama enerjisi azdır. Darbe sıkıştırma bu ikilemi yıkar. Verici, bir mikrosaniye değil yüz mikrosaniye süren uzun bir darbe yollar; fakat bu darbenin frekansını zaman içinde doğrusal olarak değiştirir. Buna doğrusal frekans modülasyonu, yani chirp denir. Alıcı, gelen yankıyı bu chirp'in aynadaki kopyası olan eşleşmiş filtreyle işler. Frekans bileşenleri tek bir anda üst üste biner ve uzun darbe, genişliği bant genişliğinin tersi kadar olan keskin bir darbeye sıkışır. Yüz mikrosaniyelik darbe, on megahertzlik bantla yüz kat sıkışır ve on beş metre çözünürlük verir. Artık hem enerjiyi hem çözünürlüğü aynı anda taşıyoruz.`,
+      narration: `Uzun darbe çok enerji taşır ama menzil çözünürlüğü kötüdür; kısa darbe iyi çözünürlük verir ama enerjisi azdır. Darbe sıkıştırma bu ikilemi yıkar. Verici, bir mikrosaniye değil yüz mikrosaniye süren uzun bir darbe yollar; fakat bu darbenin frekansını zaman içinde doğrusal olarak değiştirir. Buna doğrusal frekans modülasyonu, yani chirp denir. Alıcı, gelen yankıyı bu chirp'in aynadaki kopyası olan eşleşmiş filtreyle işler. Frekans bileşenleri tek bir anda üst üste biner ve uzun darbe, genişliği bant genişliğinin tersi kadar olan keskin bir darbeye sıkışır. Yüz mikrosaniyelik darbe, on megahertzlik bantla bin kat sıkışır ve on beş metre çözünürlük verir. Artık hem enerjiyi hem çözünürlüğü aynı anda taşıyoruz.`,
     },
   ],
   quiz: [

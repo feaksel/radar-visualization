@@ -21,7 +21,7 @@ export default {
     {
       id: 'ch04-s3',
       title: 'MTI: Durağanı Silmek',
-      narration: `En eski çözüm, hareketli hedef göstergesi, yani MTI'dır. Radar bir darbe gönderir, bir sonraki darbeyi gönderir ve iki yankıyı birbirinden çıkarır. Sabit bir dağdan veya sabit bir binadan gelen yankı her darbede aynıdır; çıkarma işlemi onu sıfırlar. Hareketli bir hedefin fazı darbeler arasında değiştiği için çıkarma işleminden sağ çıkar. Tek gecikmeli bu süzgecin bir kusuru vardır: hedefin faz kayması iki pi'nin tam katlarına denk geldiğinde, yani belirli kör hızlarda, hedef de tıpkı sabit bir cisim gibi silinir. İki veya üç gecikmeli süzgeçler bu kör hızları seyreltir. Daha güçlü yöntem ise gelen darbeleri hızlı Fourier dönüşümüyle Doppler filtresi bankasından geçirmektir.`,
+      narration: `En eski çözüm, hareketli hedef göstergesi, yani MTI'dır. Radar bir darbe gönderir, bir sonraki darbeyi gönderir ve iki yankıyı birbirinden çıkarır. Sabit bir dağdan veya sabit bir binadan gelen yankı her darbede aynıdır; çıkarma işlemi onu sıfırlar. Hareketli bir hedefin fazı darbeler arasında değiştiği için çıkarma işleminden sağ çıkar. Tek gecikmeli bu süzgecin bir kusuru vardır: hedefin faz kayması iki pi'nin tam katlarına denk geldiğinde, yani belirli kör hızlarda, hedef de tıpkı sabit bir cisim gibi silinir. Çok gecikmeli süzgeçler aynı noktalardaki çentikleri derinleştirir; kör hızları kaydıran yöntem ise birden çok farklı PRF ile ölçüm yapmaktır. Daha güçlü yöntem ise gelen darbeleri hızlı Fourier dönüşümüyle Doppler filtresi bankasından geçirmektir.`,
     },
     {
       id: 'ch04-s4',

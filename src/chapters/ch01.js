@@ -70,8 +70,8 @@ function scene1(E) {
 
   // Alt üç kart
   const cards = [
-    { t: 'L / S BANDI', h: 'Uzun menzil, yağmura dayanıklılık', s: 'Anten aynı boyutta daha dar kazançlıdır; hüzme geniş, çözünürlük orta. Uzak hava resmi ve erken ihbar için ideal.', c: '#2dd4bf' },
-    { t: 'C / X BANDI', h: 'Denge ve hassasiyet', s: 'X-bandı askerî gemilerde yüzey/ufuk araması, atış kontrol ve hassas izleme bandıdır; 3 cm dalga boyuyla 3,5° hüzme ~2 m antenle mümkün olur.', c: '#fbbf24' },
+    { t: 'L / S BANDI', h: 'Uzun menzil, yağmura dayanıklılık', s: 'Aynı boyutta kazanç daha düşük, hüzme geniştir; uzun menzil için büyük açıklık ve yüksek güç kullanılır. Uzak hava resmi ve erken ihbar için idealdir.', c: '#2dd4bf' },
+    { t: 'C / X BANDI', h: 'Denge ve hassasiyet', s: 'X-bandı askerî gemilerde yüzey/ufuk araması, atış kontrol ve hassas izleme bandıdır; 3 cm dalga boyuyla ~2 m anten yaklaşık 1° hüzme verir.', c: '#fbbf24' },
     { t: 'Ku / Ka BANDI', h: 'Kısa menzil, çok yüksek çözünürlük', s: 'Yağmur ve atmosferik sönümleme güçlüdür; yakın mesafe atış kontrolü, füze arayıcıları ve yüksek çözünürlüklü takip için kullanılır.', c: '#fb923c' },
   ];
   cards.forEach((cd, i) => {

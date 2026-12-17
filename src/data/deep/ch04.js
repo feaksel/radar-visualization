@@ -22,7 +22,7 @@ export default String.raw`
 <div class="fcard">
   <span class="flabel">TEK GECİKMELİ MTI & KÖR HIZLAR</span>
   <div class="fmath">$$|H(f_D)|^2=4\sin^2(\pi f_D T_r),\qquad v_{\text{blind},n}=\frac{n\lambda\,\mathrm{PRF}}{2}=\frac{n\lambda}{2T_r}$$</div>
-  <p><span class="inline-math">$f_D=n/T_r$</span> olduğunda çıkış sıfırdır: hedefin faz kayması her darbede tam bir tur atmıştır ve sabit clutter’dan ayırt edilemez. X-bandı, PRF 1 kHz için ilk kör hız <span class="inline-math">$\lambda\,\mathrm{PRF}/2=15\ \text{m/s}$</span>, ikincisi 30 m/s’dir. İki veya üç gecikmeli (çift/triple canceller) süzgeçler sıfırları kaydırır ve kör hızları seyreltir; PRF staggering de aynı işi görür.</p>
+  <p><span class="inline-math">$f_D=n/T_r$</span> olduğunda çıkış sıfırdır: hedefin faz kayması her darbede tam bir tur atmıştır ve sabit clutter’dan ayırt edilemez. X-bandı, PRF 1 kHz için ilk kör hız <span class="inline-math">$\lambda\,\mathrm{PRF}/2=15\ \text{m/s}$</span>, ikincisi 30 m/s’dir. İki veya üç gecikmeli (çift/triple canceller) süzgeçler aynı <span class="inline-math">$f_D=n/T_r$</span> noktalarındaki sıfırları derinleştirir ve çentikleri genişletir; kör hızları kaydıran ya da görünür hız aralığını genişleten yöntem <strong>PRF staggering</strong> (farklı PRF’lerle ölçüm) veya çoklu PRF çözümlemesidir.</p>
 </div>
 
 <h3>MTD ve CFAR: menzil–Doppler haritasından karar çıkarmak</h3>

@@ -23,7 +23,7 @@ export default String.raw`
 <p style="margin-top:10px">NATO’nun harf bandı adlandırması (A–M) IEEE bantlarından farklıdır; bir kaynak "D-bandı" diyorsa bu yaklaşık L-bandına, "I/J-bandı" ise X-bandına karşılık gelebilir. Tabloyu okurken hangi standardın kullanıldığına dikkat edin.</p>
 
 <div class="callout">
-  <strong>Bant seçimi bir ödünleşmedir.</strong> Aynı fiziksel anten açıklığında düşük frekans daha dar kazançlı ve uzun menzillidir; yüksek frekans aynı boyutla daha dar hüzme, daha yüksek çözünürlük ve daha hassas açı ölçümü verir. Ama yüksek frekansta yağmur ve atmosferik sönümleme artar, güç yükselteçlerinin verimi düşer. Bu yüzden savaş gemileri S-bandı uzun menzil radarı ile X-bandı hassas/yüzey radarını birlikte taşır.
+  <strong>Bant seçimi bir ödünleşmedir.</strong> Aynı fiziksel anten açıklığında düşük frekans daha <em>düşük</em> kazanç ve daha geniş hüzme verir; yüksek frekans aynı boyutla daha dar hüzme, daha yüksek çözünürlük ve daha hassas açı ölçümü sağlar. Düşük bantların (L/S) uzun menzil avantajı; yağmur ve atmosferik sönümün azalması, verimli yüksek güçlü yükselteçler ve aynı kazanç için çok daha büyük açıklık kullanılabilmesinden gelir. Bu yüzden savaş gemileri S-bandı uzun menzil radarı ile X-bandı hassas/yüzey radarını birlikte taşır.
 </div>
 
 <h3>Desibel: çarpma yerine toplama</h3>

@@ -13,7 +13,7 @@ const PRESETS = {
   high: { alt: 12000, range: 420 },
 };
 const RADARS = [
-  { name: 'ALPER 100-N', max: 67, band: 'X · LPI yüzey', color: '#f97316' },
+  { name: 'ALPER 100-N', max: 67, band: 'X · LPI yüzey · 36 NM', color: '#f97316', surface: true },
   { name: 'AKREP 300-N', max: 120, band: 'X+Ka atış kontrol', color: '#fdba74' },
   { name: 'ÇAFRAD ÇFR', max: 150, band: 'X çok fonksiyonlu', color: '#fbbf24' },
   { name: 'CENK 400-N', max: 400, band: 'S arama (GaN AESA)', color: '#ef4444' },
@@ -71,7 +71,8 @@ export function render(root, meta) {
     labBg(ctx, '#2dd4bf', '#60a5fa');
     const A = '#2dd4bf', B = '#60a5fa', amber = '#fbbf24', red = '#f87171', green = '#6ee7a8', dim = 'rgba(212,226,246,0.6)';
     const c = compute(state);
-    const visibleRadars = RADARS.filter((r) => c.visible && c.range <= r.max);
+    const airTarget = c.alt > 300; // yüzey radarı ALPER 100-N hava hedefleri için değerlendirilmez
+    const visibleRadars = RADARS.filter((r) => !(r.surface && airTarget) && c.visible && c.range <= r.max);
     const best = visibleRadars[0];
     ro('ro-ship', `${fmtNum(c.shipOnly, 1)} km`);
     ro('ro-hor', `${fmtNum(c.horizon, 1)} km (${fmtNum(c.horizon / 1.852, 0)} NM)`);
@@ -158,9 +159,10 @@ export function render(root, meta) {
     RADARS.slice().sort((a, b) => a.max - b.max).forEach((r, i) => {
       const yy = R.y + 196 + i * 50;
       const inRange = c.range <= r.max;
-      const ok = c.visible && inRange;
-      const stTxt = !inRange ? 'menzil dışı' : !c.visible ? 'ufuk engeli' : 'görüşte ✓';
-      const stCol = ok ? green : !inRange ? dim : red;
+      const notApplicable = r.surface && airTarget;
+      const ok = c.visible && inRange && !notApplicable;
+      const stTxt = notApplicable ? 'yüzey radarı' : !inRange ? 'menzil dışı' : !c.visible ? 'ufuk engeli' : 'ufuk + menzil ✓';
+      const stCol = notApplicable ? dim : ok ? green : !inRange ? dim : red;
       const x = R.x + 16, w = R.w - 32;
       D.panel(ctx, x, yy, w, 42, { fill: 'rgba(7,13,24,0.64)', stroke: D.withAlpha(r.color, ok ? 0.5 : 0.16), r: 10 });
       D.text(ctx, r.name, x + 12, yy + 18, { size: 12.5, family: 'display', weight: 600, color: '#f2f7fd' });
@@ -168,8 +170,8 @@ export function render(root, meta) {
       D.text(ctx, `${r.max} km`, x + w - 82, yy + 27, { size: 11, family: 'mono', color: r.color, align: 'right', weight: 600 });
       D.text(ctx, stTxt, x + w - 10, yy + 27, { size: 10, family: 'mono', color: stCol, align: 'right', weight: 600 });
     });
-    D.text(ctx, 'Menzil değerleri üretici/enstrümantasyon verileridir; ufuk aynı direk', R.x + 18, R.y + R.h - 26, { size: 10.2, family: 'body', color: 'rgba(205,222,244,0.52)' });
-    D.text(ctx, 'yüksekliğindeki tüm radarlar için ortak fiziksel sınırdır.', R.x + 18, R.y + R.h - 11, { size: 10.2, family: 'body', color: 'rgba(205,222,244,0.52)' });
+    D.text(ctx, 'Menzil değerleri üretici beyanıdır; ALPER 100-N yüzey radarıdır, hava hedefleri için sayılmaz.', R.x + 18, R.y + R.h - 26, { size: 9.8, family: 'body', color: 'rgba(205,222,244,0.52)', maxWidth: R.w - 36 });
+    D.text(ctx, 'Ufuk, aynı direk yüksekliğindeki tüm radarlar için ortak fiziksel sınırdır.', R.x + 18, R.y + R.h - 11, { size: 9.8, family: 'body', color: 'rgba(205,222,244,0.52)', maxWidth: R.w - 36 });
   }
 
   let raf = 0; const t0 = performance.now();

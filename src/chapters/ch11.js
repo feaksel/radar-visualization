@@ -152,12 +152,12 @@ function scene3(E) {
     return { color: lit ? withAlpha(col, 0.35 + val * 0.55) : 'rgba(255,255,255,0.04)', glow: lit && val > 0.8 ? 4 : 0 };
   });
   text(ctx, 'yeryüzü şeridi — yankılar biriktikçe yüksek çözünürlüklü görüntü oluşur', 142, groundY + 82, { size: 10.5, family: 'mono', color: 'rgba(205,222,244,0.55)' });
-  text(ctx, 'menzil çözünürlüğü: c / (2B)   ·   yan açı çözünürlüğü: λ / (2·L_s)', 102, 612, { size: 11.5, family: 'mono', color: withAlpha(a, 0.85) });
+  text(ctx, 'menzil çözünürlüğü: c / (2B)   ·   yan açı: δ_az ≈ R·λ / (2·L_s)  (ideal D / 2)', 102, 612, { size: 11.5, family: 'mono', color: withAlpha(a, 0.85) });
 
   // Sağ üst: formüller ve karşılaştırma
   panel(ctx, 884, 196, 636, 236, { fill: 'rgba(8,14,26,0.72)', stroke: withAlpha(b, 0.22), r: 18 });
   chip(ctx, 906, 224, 'ÇÖZÜNÜRLÜK — gerçek açıklık vs sentetik', b);
-  eqBox(ctx, 906, 244, 592, 78, '', 'δ_r = c / (2B)      δ_az ≈ λ / (2·L_s)      δ_az^ideal ≈ D / 2', null, b, { formulaSize: 17 });
+  eqBox(ctx, 906, 244, 592, 78, '', 'δ_r = c/(2B)   δ_az ≈ R·λ/(2·L_s)   δ_az^ideal ≈ D/2', null, b, { formulaSize: 17 });
   text(ctx, 'Gerçek açıklıkta δ_az = R·λ/D menzille büyür; SAR’da D/2 (ideal) menzilden bağımsızdır!', 906, 348, { size: 11.5, family: 'mono', color: '#f5f8fd' });
   text(ctx, 'Daha küçük anten → daha geniş hüzme → daha uzun sentetik açıklık → daha ince çözünürlük (bedeli: hareket telafisi).', 906, 372, { size: 11, family: 'body', color: 'rgba(205,222,244,0.6)', maxWidth: 592 });
   // 3 küçük faktör
@@ -206,7 +206,7 @@ function scene4(E) {
   const { ctx, u, t, accent: a, accent2: b } = E;
   E.header('Büyük Sentez: Bir Yankının On İlkesi', 'Bütün yolculuk on ilkede: denklemden sahaya, millî ekosisteme kadar.');
   const principles = [
-    ['Radar denklemi', 'Menzil R⁴ ile; güç ve açıklıkla ölçeklenir.', '#fbbf24'],
+    ['Radar denklemi', 'Güç ve açıklık R⁴ etkisiyle; menzil dördüncü kökle ölçeklenir.', '#fbbf24'],
     ['Çözünürlük = bant', 'Darbe sıkıştırma enerji ile çözünürlüğü barıştırır.', '#5ad7e8'],
     ['PRF ödünleşimi', 'Menzil, hız ve tutulma arasında denge kurulur.', '#6ee7a8'],
     ['Doppler gücü', 'Hareketi görünür kılar, clutter’ı bastırır.', '#f472b6'],

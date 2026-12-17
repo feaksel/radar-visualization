@@ -110,8 +110,8 @@ function scene2(E) {
   const rows = [
     { l: 'Düzgün: yan lob', v: '−13,2 dB', bar: 0.34, c: '#fbbf24' },
     { l: 'Hamming: yan lob', v: '−43 dB', bar: 0.94, c: a },
-    { l: 'Düzgün: hüzme', v: '≈ 5,0°', bar: 0.42, c: '#fbbf24' },
-    { l: 'Hamming: hüzme', v: '≈ 6,8°', bar: 0.62, c: a },
+    { l: 'Düzgün: hüzme', v: '≈ 6,7°', bar: 0.56, c: '#fbbf24' },
+    { l: 'Hamming: hüzme', v: '≈ 10,1°', bar: 0.84, c: a },
   ];
   rows.forEach((r, i) => {
     const yy = 474 + i * 35;

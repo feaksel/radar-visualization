@@ -58,7 +58,7 @@ export const labList = [
     chapter: 7,
     tag: 'GEMİ RADARI',
     blurb: 'Gemi direk yüksekliğini, hedef irtifasını ve mesafeyi değiştirerek radar ufkunu hesaplayın. Aynı hedefin hangi millî radarın menzilinde ve ufkunun içinde kaldığını karşılaştırın.',
-    prompt: '30 m direk ve 10 m irtifada uçan seyir füzesiyle başlayın: radar ufku yalnızca ~36 km’dir; 400 km enstrümantasyon menzili olan CENK 400-N bile onu bu mesafeden göremez. Hedefi 8 km irtifaya çıkarın; ufkun nasıl 400 km’yi aştığını ve CENK/ÇAFRAD menzilinin belirleyici olduğunu görün. Kırılmasız (geometrik) ufuk seçeneğiyle farkı karşılaştırın.',
+    prompt: '30 m direk ve 10 m irtifada uçan seyir füzesiyle başlayın: radar ufku yalnızca ~36 km’dir; 400 km enstrümantasyon menzili olan CENK 400-N bile onu bu mesafeden göremez. Hedefi 10 km irtifaya çıkarın: ufuk ~435 km’ye çıkar; CENK 400-N’de menzil sınırı (400 km), ÇAFRAD UMR’de ise ufuk (~435 km < 450 km) belirleyici olur. Kırılmasız (geometrik) ufuk seçeneğiyle farkı karşılaştırın.',
   },
 ];
 

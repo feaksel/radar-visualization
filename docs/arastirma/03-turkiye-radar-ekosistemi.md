@@ -28,7 +28,7 @@
 | IFF | — | Dönmeyen aktif faz dizili IFF, STANAG 4193 Mod 1/2/3/C/S/5 | 450 km |
 
 - GaN tabanlı AESA; tek direkte toplanabilir veya gövdeye dağıtık yerleştirilebilir.
-- **Faz-1:** 2012 SSİK kararı (basın); tek yüzeyli ÇFR-1 ve AYR-1 (GaAs T/R modülleri ile) 2018’de TCG Göksu (F-497) helikopter pistine yerleştirildi; Aralık 2018’de Şimşek hedef İHA’sına karşı ESSM canlı atışı başarılı oldu (SavunmaSanayiST, KURE, Defence Turkey).
+- **Faz-1:** 2012 SSİK kararı (basın); tek yüzeyli ÇFR-1 ve AYR-1 (GaAs T/R modülleri ile) 2018’de TCG Göksu (F-497) helikopter pistine yerleştirildi; Aralık 2018’de TUSAŞ ŞİMŞEK yüksek hızlı hedef uçağına karşı ESSM canlı atışı başarılı oldu (SavunmaSanayiST, KURE, Defence Turkey).
 - **Faz-2 / TF-2000:** çok yüzlü sürümler ve UMR; seri üretimde GaN T/R modüllerine geçiş. TF-2000’in 2024–2025 tanıtılan tasarımlarında radar yerleşimi değişti (UMR gövde çevresine, ÇFR ana direğe); nihai konfigürasyon resmî kaynaklara bağlı.
 - **ÇAFRAD METE (03.2026 broşürü):** 4 sabit panelli X-bandı 4D çok fonksiyonlu AESA; 360°, 70° irtifa, ±25° yalpa / ±10° baş-kıç vurma stabilizasyonu, monopulse, >1000 iz, 3 eşzamanlı ateş kontrol penceresi, gemi topu ateş desteği, füze güdümü, karıştırıcı tespiti, “en az karıştırılan frekans”, zarif bozulma. (Basında IDEF 2025’te tanıtılan “CENK 4D 2-Axis AESA Multifunctional Radar” ile ilişkilendirilebilir; broşür dosya adı `cenk-350-n`.)
 

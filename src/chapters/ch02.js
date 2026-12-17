@@ -133,7 +133,7 @@ function scene2(E) {
   const cards = [
     { l: 'GÜÇ', v: '×16', s: '2× menzil için tepe gücü', c: '#fbbf24' },
     { l: 'ANTEN ÇAPI', v: '×2 → menzil ×2', s: 'Aynı bantta G² ∝ D⁴; kazanç ×16', c: b },
-    { l: 'FREKANS', v: 'düşük f → daha uzun R', s: 'Aynı fiziksel açıklıkta R_max ∝ √λ', c: '#6ee7a8' },
+    { l: 'FREKANS', v: 'düşük f → az yağmur kaybı', s: 'Aynı açıklıkta kazanç düşer; büyük açıklık şart', c: '#6ee7a8' },
     { l: 'ENTEGRASYON', v: 'N darbe → +10log N', s: 'koherent entegrasyon: SNR ∝ N', c: '#a78bfa' },
   ];
   cards.forEach((cd, i) => {
@@ -148,7 +148,7 @@ function scene2(E) {
 function rcsDbSm(degFromNose) {
   const th = (degFromNose * Math.PI) / 180;
   const a = Math.abs(Math.sin(th));
-  return -8 + 19 * Math.pow(a, 2.6) + 2.2 * Math.cos(2 * th) * (1 - a);
+  return -10 + 22 * Math.pow(a, 2.6) + 1.5 * Math.cos(2 * th) * (1 - a);
 }
 
 function scene3(E) {
@@ -187,12 +187,12 @@ function scene3(E) {
   const curDb = rcsDbSm(sweepDeg), curM2 = Math.pow(10, curDb / 10);
   text(ctx, 'bakış açısı', cx, 252, { size: 10.5, family: 'mono', color: 'rgba(205,222,244,0.5)', align: 'center' });
   const sideDb = rcsDbSm(90), noseDb = rcsDbSm(0);
-  tag(ctx, 102, 260, `burun: ${noseDb.toFixed(0)} dBsm`, { color: b, bg: 'rgba(7,13,24,0.85)', border: withAlpha(b, 0.3), size: 11, family: 'mono' });
-  tag(ctx, 102, 296, `yan: ${sideDb.toFixed(0)} dBsm`, { color: '#f87171', bg: 'rgba(7,13,24,0.85)', border: withAlpha('#f87171', 0.3), size: 11, family: 'mono' });
+  tag(ctx, 102, 260, `burun: ${noseDb.toFixed(1)} dBsm`, { color: b, bg: 'rgba(7,13,24,0.85)', border: withAlpha(b, 0.3), size: 11, family: 'mono' });
+  tag(ctx, 102, 296, `yan: ${sideDb.toFixed(1)} dBsm`, { color: '#f87171', bg: 'rgba(7,13,24,0.85)', border: withAlpha('#f87171', 0.3), size: 11, family: 'mono' });
   panel(ctx, 122, 560, 618, 62, { fill: 'rgba(7,13,24,0.82)', stroke: withAlpha(b, 0.25), r: 12 });
   text(ctx, `anlık: ${curDb > 0 ? '+' : ''}${curDb.toFixed(1)} dBsm  ≈ ${curM2 < 1 ? curM2.toFixed(2) : curM2.toFixed(1)} m²`, 148, 598, { size: 18, family: 'mono', weight: 600, color: b });
   text(ctx, `açı: ${sweepDeg.toFixed(0)}°`, 710, 598, { size: 13, family: 'mono', color: 'rgba(205,222,244,0.6)', align: 'right' });
-  text(ctx, 'Aynı uçak: burundan bakışta ~0,1 m², yandan bakışta onlarca m².', 148, 616, { size: 10.5, family: 'body', color: 'rgba(205,222,244,0.55)' });
+  text(ctx, `Aynı uçak (örnek model): burundan ~${(10 ** (noseDb / 10)).toFixed(2)} m², yandan ~${(10 ** (sideDb / 10)).toFixed(1)} m²; gerçekte 10–100 kat değişebilir.`, 148, 616, { size: 10.5, family: 'body', color: 'rgba(205,222,244,0.55)' });
 
   // Sağ: RKA büyüklük skalası
   panel(ctx, 804, 196, 716, 420, { fill: 'rgba(8,14,26,0.72)', stroke: withAlpha(b, 0.2), r: 18 });

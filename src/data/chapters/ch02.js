@@ -16,7 +16,7 @@ export default {
     {
       id: 'ch02-s2',
       title: 'R⁴ Laneti ve Menzil Ölçeği',
-      narration: `Menzil dördüncü kuvvetle büyüdüğü için küçük istekler büyük bedeller ister. Aynı hedefi iki kat uzaktan görmek istiyorsanız verici gücünü on altı kat artırmalısınız; çünkü iki üzeri dört on altı eder. Diğer yol, anten açıklığını iki katına çıkarmaktır: kazanç alanla, yani çapın karesiyle büyüdüğü için, iki kat çap kazancı dört kat, iki yönlü kazanç çarpımını on altı kat yapar ve menzili ikiye katlar. Ya da daha düşük frekansa geçebilirsiniz; aynı fiziksel antenle dalga boyu büyüyünce kazanç artar, ancak hüzme genişler. İşte S-bandı uzun menzilli arama radarlarının, X-bandının ise hassas takip ve atış kontrol radarlarının tercih edilmesinin sebebi bu ödünleşmedir.`,
+      narration: `Menzil dördüncü kuvvetle büyüdüğü için küçük istekler büyük bedeller ister. Aynı hedefi iki kat uzaktan görmek istiyorsanız verici gücünü on altı kat artırmalısınız; çünkü iki üzeri dört on altı eder. Diğer yol, anten açıklığını iki katına çıkarmaktır: kazanç alanla, yani çapın karesiyle büyüdüğü için, iki kat çap kazancı dört kat, iki yönlü kazanç çarpımını on altı kat yapar ve menzili ikiye katlar. Ya da daha düşük frekansa geçebilirsiniz; ama aynı fiziksel anten açıklığıyla dalga boyu büyüyünce kazanç düşer ve hüzme genişler. Düşük bantların uzun menzil avantajı, yağmur ve atmosfer sönümünün azalmasından ve çok daha büyük anten açıklığı kullanılabilmesinden gelir. İşte S-bandı uzun menzilli arama radarlarının, X-bandının ise hassas takip ve atış kontrol radarlarının tercih edilmesinin sebebi bu ödünleşmedir.`,
     },
     {
       id: 'ch02-s3',

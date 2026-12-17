@@ -196,16 +196,16 @@ function scene3(E) {
   line(ctx, gx, gy, gx, gy + gh, { color: 'rgba(255,255,255,0.15)', lw: 1.2 });
   // desen: cos²(2π h sinθ / λ); S-bandında (λ=10 cm) loblar ~0,1° aralıkla dizilir (X-bandında daha sık)
   const hr = 30, lam = 0.1, degMax = 0.9;
-  const lob = (deg) => { const th = (deg * Math.PI) / 180; return Math.pow(Math.cos((TAU * hr * Math.sin(th)) / lam / 2), 2); };
+  const lob = (deg) => { const th = (deg * Math.PI) / 180; return Math.pow(Math.cos((TAU * hr * Math.sin(th)) / lam), 2); };
   ctx.save(); ctx.beginPath();
-  for (let i = 0; i <= 360; i++) { const deg = (i / 360) * degMax; const v = 0.1 + 0.82 * lob(deg) * ep(u, 0.05, 0.4); const xx = gx + (deg / degMax) * gw, yy = gy + gh - v * gh; if (i === 0) ctx.moveTo(xx, yy); else ctx.lineTo(xx, yy); }
+  for (let i = 0; i <= 540; i++) { const deg = (i / 540) * degMax; const v = 0.1 + 0.82 * lob(deg) * ep(u, 0.05, 0.4); const xx = gx + (deg / degMax) * gw, yy = gy + gh - v * gh; if (i === 0) ctx.moveTo(xx, yy); else ctx.lineTo(xx, yy); }
   ctx.strokeStyle = b; ctx.lineWidth = 2.4; ctx.shadowColor = b; ctx.shadowBlur = 10; ctx.stroke(); ctx.restore();
   for (let d = 0; d <= 9; d += 1) { const deg = d * 0.1; const xx = gx + (deg / degMax) * gw; line(ctx, xx, gy + gh, xx, gy + gh + 5, { color: 'rgba(255,255,255,0.22)', lw: 1 }); text(ctx, `${deg.toFixed(1)}°`, xx, gy + gh + 20, { size: 10.5, family: 'mono', color: 'rgba(205,222,244,0.55)', align: 'center' }); }
   text(ctx, 'yükseklik açısı (X-bandında loblar daha da sıklaşır)', gx + gw, gy + gh + 38, { size: 10.5, family: 'mono', color: 'rgba(205,222,244,0.5)', align: 'right' });
   text(ctx, 'parlak lob', gx + gw - 170, gy + 22, { size: 10, family: 'mono', color: b });
   text(ctx, 'sönüm çukuru', gx + gw - 54, gy + 22, { size: 10, family: 'mono', color: '#f87171' });
   // hedef açısı göstergesi (çok küçük açı)
-  const tDeg = 0.2 + 0.11 * Math.sin(t * 0.6);
+  const tDeg = 0.2 + 0.09 * Math.sin(t * 0.6);
   const txx = gx + (tDeg / degMax) * gw, tyy = gy + gh - (0.1 + 0.82 * lob(tDeg)) * gh;
   line(ctx, txx, gy, txx, gy + gh, { color: withAlpha('#fbbf24', 0.6), lw: 1.5, dash: [3, 4] });
   glowDot(ctx, txx, tyy, 4.5, '#fbbf24', 10, 1);

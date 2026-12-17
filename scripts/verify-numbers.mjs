@@ -122,6 +122,17 @@ const guards = [
   ['src/data/glossary.js', /dörmeyen|Hacim\/suüstü/, 'dönmeyen / suüstü yazımı'],
   ['src/data/deep/ch02.js', /39\{,\}7/, 'menzil sonucu 39,8 km olmalı'],
   ['src/data/chapters/ch08.js', /yüz otuz kilometre/, 'CENK 400-N menzil ifadesi kontrolü'],
+  ['src/data/chapters/ch02.js', /kazanç artar, ancak hüzme genişler/, 'sabit açıklıkta frekans-kazanç ilişkisi doğru olmalı'],
+  ['src/data/deep/ch02.js', /kazancı da artırdığından/, 'sabit açıklıkta düşük frekans kazancı düşürür'],
+  ['src/data/deep/ch01.js', /daha dar kazançlı/, 'düşük frekans aynı açıklıkta daha düşük kazanç verir'],
+  ['src/data/chapters/ch03.js', /yüz kat sıkışır/, 'BT=1000 → bin kat sıkışır'],
+  ['src/chapters/ch03.js', /100× sıkışır/, 'BT=1000 → 1000× sıkışır'],
+  ['src/data/chapters/ch04.js', /kör hızları seyreltir/, 'kör hızları PRF staggering seyreltir'],
+  ['src/data/deep/ch04.js', /kör hızları seyreltir/, 'çok gecikmeli süzgeç sıfırları kaydırmaz'],
+  ['src/data/deep/ch08.js', /hedef İHA/, 'TUSAŞ ŞİMŞEK hedef uçağı olmalı'],
+  ['src/data/timeline.js', /hedef İHA/, 'TUSAŞ ŞİMŞEK hedef uçağı olmalı'],
+  ['src/data/deep/ch08.js', /monotonda/, 'monopulse (tek darbe) yazımı'],
+  ['src/chapters/ch11.js', /δ_az ≈ λ \/ \(2·L_s\)/, 'SAR doğrusal çözünürlük R·λ/(2L_s) olmalı'],
 ];
 let gOk = 0;
 for (const [file, re, msg] of guards) {

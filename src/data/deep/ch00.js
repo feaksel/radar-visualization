@@ -35,7 +35,7 @@ export default String.raw`
   <div><strong>00–02 · Dil ve bütçe</strong><span>Yankı, elektromanyetik dalga, bantlar, desibel, anten, radar denklemi ve RKA.</span></div>
   <div><strong>03–04 · Zaman ve hareket</strong><span>Darbe, menzil çözünürlüğü, PRF, darbe sıkıştırma; Doppler, clutter, MTI, CFAR.</span></div>
   <div><strong>05–06 · Elektronik tarama</strong><span>Faz dizileri, hüzme şekillendirme, monopulse, PESA’dan AESA’ya; T/R modülü, GaN, dijital hüzmeleme, ECCM.</span></div>
-  <div><strong>07 · Deniz radarı</strong><span>Ufuk, gizli hüzme yayılımı, gemi radar süiti, dönen ve sabit yüzeyler, dünya örnekleri.</span></div>
+  <div><strong>07 · Deniz radarı</strong><span>Ufuk, atmosferik kırılma ve çok yollu yayılım, gemi radar süiti, dönen ve sabit yüzeyler, dünya örnekleri.</span></div>
   <div><strong>08–09 · Türkiye</strong><span>CENK, ÇAFRAD, AKREP, ALPER, MURAD, ALP, KALKAN ve millî ekosistem.</span></div>
   <div><strong>10–11 · Pratik ve gelecek</strong><span>Tasarım akışı, sayısal bütçe, AESA boyutlandırma, test; elektronik harp, SAR ve sentez.</span></div>
 </div>

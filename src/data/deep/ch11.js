@@ -21,10 +21,10 @@ export default String.raw`
 <p>Gerçek açıklıklı bir radarın yan açı (cross-range) çözünürlüğü <span class="inline-math">$\delta_{az}\approx R\theta_{3\text{dB}}\approx R\lambda/D$</span>’dir: menzil arttıkça kötüleşir. SAR, platform hareketi boyunca aynı bölgeye farklı açılardan bakıp yankıların faz geçmişini koherent olarak işleyerek sentetik bir açıklık <span class="inline-math">$L_s=vT$</span> oluşturur. İdeal şerit haritalama (strip-map) SAR’da yan açı çözünürlüğü:</p>
 <div class="fcard">
   <span class="flabel">SAR ÇÖZÜNÜRLÜĞÜ</span>
-  <div class="fmath">$$\delta_r=\frac{c}{2B},\qquad \delta_{az}\approx\frac{\lambda}{2L_s}\quad\text{(sentetik açıklık)},\qquad \delta_{az}^{\text{ideal}}\approx\frac{D}{2}$$</div>
+  <div class="fmath">$$\delta_r=\frac{c}{2B},\qquad \delta_{az}\approx\frac{R\lambda}{2L_s}\ \text{(doğrusal; açısal: }\lambda/(2L_s)\text{ rad)},\qquad \delta_{az}^{\text{ideal}}\approx\frac{D}{2}$$</div>
   <p>Burada <span class="inline-math">$D$</span> gerçek anten uzunluğudur; ilginç biçimde daha küçük anten, daha geniş hüzme ve daha uzun sentetik açıklık sayesinde daha ince yan açı çözünürlüğü verebilir (menzil bağımsız!). Pratikte hareket hatası, türbülans ve hedef hareketi bu sınırı zorlar; odaklama (motion compensation, autofocus) kritik önemdedir.</p>
 </div>
-<p><strong>ISAR</strong> (ters SAR) ise radar sabitken hedefin (örneğin bir geminin veya uçağın) kendi dönme/ötelenme hareketini kullanarak hedefin iki boyutlu görüntüsünü oluşturur. Deniz hedeflerinde gemi yalpalama/baş-kıç vurma hareketi farklı yönlerden yankı toplanmasını sağlar; uzun izleme süresi ve yüksek bant genişliği gerekir. SAR/ISAR görüntüleme, sınıflandırma ve hedef tanıma (ATR) için güçlü bir kaynaktır; MURAD ve FULMAR ailelerinin görev profillerinde de yer alır.</p>
+<p><strong>ISAR</strong> (ters SAR) ise radar sabitken hedefin (örneğin bir geminin veya uçağın) kendi dönme/ötelenme hareketini kullanarak hedefin iki boyutlu görüntüsünü oluşturur. Deniz hedeflerinde gemi yalpalama/baş-kıç vurma hareketi farklı yönlerden yankı toplanmasını sağlar; uzun izleme süresi ve yüksek bant genişliği gerekir. SAR/ISAR görüntüleme, sınıflandırma ve hedef tanıma (ATR) için güçlü bir kaynaktır. SAR yetenekleri MURAD ve FULMAR gibi hava radarlarının görev profillerinde de yer alır; ISAR daha çok deniz/yer hedeflerinin sınıflandırılmasında kullanılır.</p>
 
 <h3>Büyük sentez: bir yankının on ilkesi</h3>
 <ol>

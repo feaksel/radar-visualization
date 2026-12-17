@@ -52,7 +52,7 @@ export const timeline = [
   },
   {
     year: '2018', title: 'ÇAFRAD Faz-1 canlı atış testi', ch: 8, img: null,
-    text: 'Tek yüzeyli ÇFR-1 ve AYR-1 prototipleri TCG Göksu fırkateynine yerleştirildi. Aralık 2018’deki atış testinde ÇFR hedef İHA’yı tespit ve takip etti, AYR ESSM füzesini yönlendirdi ve hedef vuruldu.',
+    text: 'Tek yüzeyli ÇFR-1 ve AYR-1 prototipleri TCG Göksu fırkateynine yerleştirildi. Aralık 2018’deki atış testinde ÇFR, TUSAŞ ŞİMŞEK hedef uçağını tespit ve takip etti; AYR ESSM füzesini yönlendirdi ve hedef vuruldu.',
     credit: 'Tarihsel dönüm noktası',
   },
   {

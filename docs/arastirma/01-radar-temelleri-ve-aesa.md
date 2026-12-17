@@ -3,7 +3,7 @@
 ## 1. Radar zinciri ve temel denklem
 - Monostatik radar denklemi: `P_r = P_t G² λ² σ / ((4π)³ R⁴ L)`; SNR için paydaya `k T₀ B F` eklenir.
 - Tepe güç `P_t`, eşleşmiş filtreli darbeli radarda bant genişliği `B ≈ 1/τ`. Örnek: X-bandı 9,5 GHz, 100 kW, 40 dBi, 5 m², 50 km, 10 MHz, NF 3 dB, L 8 dB → `P_r = −84.0 dBm`, `N = −101.0 dBm`, `SNR = +9.0 dB`, 13 dB eşiğinde `R_max ≈ 39.8 km`. (Projede `scripts/verify-numbers.mjs` ile doğrulanır.)
-- `R_max ∝ (P_t G² λ² σ / (B F L))^(1/4)`: 2× menzil = 16× güç; aynı bantta 2× çap (G ∝ D²) → G² ×16 → 2× menzil; aynı fiziksel açıklıkta daha düşük frekans (λ ↑) → `R_max ∝ √λ` ama hüzme genişler.
+- `R_max ∝ (P_t G² λ² σ / (B F L))^(1/4)`: 2× menzil = 16× güç; aynı bantta 2× çap (G ∝ D²) → G² ×16 → 2× menzil. Frekans etkisi sabit tutulan büyüklüğe bağlıdır: kazanç sabitken λ ↑ → açıklık `A_e ∝ λ²` büyür ve `R_max ∝ √λ`; fiziksel açıklık sabitken `G = 4πA_e/λ²` nedeniyle düşük frekans kazancı düşürür ve serbest uzayda `R_max ∝ λ^(−1/2)` olur. L/S bantlarının uzun menzil avantajı büyük açıklık, yüksek güç, düşük yağmur/atmosfer kaybı ve genellikle daha büyük hedef RKA’sından gelir.
 
 ## 2. Anten ve bantlar
 - IEEE bantları: L 1–2, S 2–4, C 4–8, X 8–12, Ku 12–18, K 18–27, Ka 27–40 GHz. NATO harf adlandırması farklıdır.

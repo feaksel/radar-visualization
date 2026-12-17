@@ -4,7 +4,7 @@
 
 Elektrik-elektronik mühendisliği öğrencileri, teknik meraklılar ve savunma teknolojileri okurları için **sesli, animasyonlu, etkileşimli Türkçe radar ansiklopedisi**. Bir yankının gecikmesinden yola çıkıp radar denklemine, darbe sıkıştırmaya, Doppler ve CFAR’a, faz dizilerinden AESA’nın T/R modüllerine, gemi radarlarına ve Türkiye’nin millî radar ekosistemine — **CENK, ÇAFRAD, AKREP, ALPER, MURAD, ALP, KALKAN** — uzanan zinciri 52 özel canvas sahnesinde anlatır.
 
-- **12 bölüm · 52 sahne · 43:00 Türkçe nöral erkek anlatım** (`erkamk/yazgi-tts-1`, `male-01`, `ffmpeg` -16 LUFS yayın mastering’i, 96 kbps MP3; 52/52 kelime hizalı manifest)
+- **12 bölüm · 52 sahne · 43:20 Türkçe nöral erkek anlatım** (`erkamk/yazgi-tts-1`, `male-01`, `ffmpeg` -16 LUFS yayın mastering’i, 96 kbps MP3; 52/52 kelime hizalı manifest)
 - **Kelime bazlı karaoke altyazı** (`faster-whisper` zamanlamalarıyla), CC aç/kapat, hız (0.75×–1.75×), sessize alma
 - **6 interaktif laboratuvar**: Radar Denklemi, Darbe & Sıkıştırma, Doppler & MTI, Faz Dizisi & Hüzme, CFAR & Tespit, Deniz Ufku & Radar Süiti
 - **Ansiklopedi çekmecesi**: 12 bölüm derinleşme notu (KaTeX formüllü), 24 açıklamalı mini test sorusu, 126 terimlik sözlük, 14 duraklı görselli tarihçe
@@ -149,7 +149,7 @@ py -3.12 scripts/generate_audio.py --force             # tümünü yeniden üret
 ## Kalite ve Test
 
 - `npm test` — Playwright smoke testleri: veri bütünlüğü (12 bölüm, 52 sahne, 52 manifest kaydı), kapak, oynat/duraklat, gezinme, zaman çizelgesi, hız/CC/ses/kısayollar, KaTeX derinleşme, quiz skorlama + `localStorage`, sözlük arama, tarihçe görselleri/yerleşimi, 12 bölüm çekmecesi, 6 laboratuvarın açılışı/etkileşimi/özel doğrulamaları (“İlgili bölümü aç”, CFAR sabit eşik yanlış alarmı, radar denklemi çıktıları, darbe 15 m çözünürlük, deniz ufku), bölüm sonu/final kartları, devam etme, mobil/tablet altyazı çakışma kontrolü, sıfır konsol hatası.
-- `npm run verify` — 64/64 sayısal kontrol + 9/9 metin koruması (radar denklemi, R⁴, çözünürlük, PRF, Doppler, CFAR α, anten, AESA boyutlandırma, zarif bozulma, radar ufku, SAR, metin regresyonları).
+- `npm run verify` — 64/64 sayısal kontrol + 20/20 metin koruması (radar denklemi, R⁴, çözünürlük, PRF, Doppler, CFAR α, anten, AESA boyutlandırma, zarif bozulma, radar ufku, SAR, metin regresyonları).
 - Ayrıntılar: [`docs/QA-RAPORU.md`](docs/QA-RAPORU.md), kaynaklar: [`docs/KAYNAKCA.md`](docs/KAYNAKCA.md), tam anlatı metni: [`docs/SUNUM_METNI.md`](docs/SUNUM_METNI.md).
 
 ## Notlar ve Sınırlar

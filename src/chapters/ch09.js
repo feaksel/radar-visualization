@@ -169,10 +169,10 @@ function scene3(E) {
   E.header('MURAD, ALP ve KALKAN: Gökyüzü ve Kara', 'Aynı teknoloji tabanı üç farklı dünyada: avcı uçağının burnunda, erken ihbar hattında ve hava savunma ağında.');
   const cols = [
     { t: 'MURAD 100-A', sub: 'AESA BURUN RADARI', c: '#38bdf8', motif: 'jet',
-      rows: [['Sınıf', 'X-bandı AESA · GaN'], ['Hüzme', 'çevik + alt dizi DBF'], ['Modlar', 'BVR güdüm, MTT, SAR, GMTI'], ['Platform', 'F-16 Özgür · Kızılelma']],
+      rows: [['Sınıf', 'AESA · geniş bant · GaN'], ['Hüzme', 'çevik + alt dizi DBF'], ['Modlar', 'BVR güdüm, MTT, SAR, GMTI'], ['Platform', 'F-16 Özgür · Kızılelma']],
       note: '2025 faaliyet raporu: GÖKDOĞAN ile test; Kızılelma’da radar güdümlü BVR atışı.' },
-    { t: 'ALP 100-G / 300-G', sub: 'ERKEN İHBAR RADARI', c: '#f97316', motif: 'truck',
-      rows: [['Bant', 'S-bandı AESA + DBF'], ['ALP 100-G', '>100 NM · 8×8 mobil'], ['ALP 300-G', 'balistik + stealth · 30 dk kurulum'], ['Güvenilirlik', '3000 sa MTBCF · %99,9']],
+    { t: 'ALP 100-G / 300-G', sub: 'GÖZETLEME & ERKEN İHBAR', c: '#f97316', motif: 'truck',
+      rows: [['Bant', 'S-bandı AESA + DBF'], ['ALP 100-G', '>100 NM · 8×8 mobil'], ['ALP 300-G', 'uzun menzil · düşük RKA · ARM'], ['Güvenilirlik', '3000 sa MTBCF · %99,9']],
       note: 'ALP 500-G sabit SEİRS üyesi; entegre Mode 5 IFF, karıştırıcı yön bulma, C-RAM.' },
     { t: 'KALKAN 100-G', sub: 'HAVA SAVUNMA ARAMA', c: '#6ee7a8', motif: 'mobile',
       rows: [['Bant', 'X-bandı · çok hüzmeli AESA'], ['Menzil', '70+ km etkin'], ['Yetenek', '3B iz · DBF · entegre IFF'], ['Entegrasyon', 'AKREP 100-G · CRAM']],

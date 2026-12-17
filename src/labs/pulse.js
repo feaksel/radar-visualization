@@ -37,7 +37,7 @@ export function render(root, meta) {
       ${ctlSlider('r-tau', 'Darbe süresi τ', 0, 100, 0.5, invLog(10, 0.1, 60), (v) => `${fmtNum(logMap(v, 0.1, 60), 2)} µs`)}
       ${ctlSlider('r-b', 'Chirp bant genişliği B', 0, 100, 0.5, invLog(10, 0.5, 40), (v) => `${fmtNum(logMap(v, 0.5, 40), 1)} MHz`)}
       ${ctlSlider('r-prf', 'PRF', 0, 100, 0.5, invLog(10, 1, 40), (v) => `${fmtNum(logMap(v, 1, 40), 1)} kHz`)}
-      ${ctlSlider('r-r1', '1. hedef menzili', 0, 100, 0.5, invLog(30, 3, 140), (v) => fmtKm(logMap(v, 3, 140)))}
+      ${ctlSlider('r-r1', '1. hedef menzili', 0, 100, 0.5, invLog(10, 3, 140), (v) => fmtKm(logMap(v, 3, 140)))}
       ${ctlSlider('r-sep', 'Hedefler arası mesafe', 0, 100, 0.5, invLog(0.2, 0.03, 25), (v) => fmtKm(logMap(v, 0.03, 25)))}
       ${ctlToggle('tg-chirp', 'LFM darbe sıkıştırma', true, 'Kapalıyken sıkıştırmasız darbe çözünürlüğü kullanılır')}
     </div>
@@ -47,7 +47,7 @@ export function render(root, meta) {
     ${labTip(meta)}`;
 
   const { ctx, prepare } = setupCanvas(root);
-  const state = { tauLog: invLog(10, 0.1, 60), bLog: invLog(10, 0.5, 40), prfLog: invLog(10, 1, 40), r1Log: invLog(30, 3, 140), sepLog: invLog(0.2, 0.03, 25), chirp: true };
+  const state = { tauLog: invLog(10, 0.1, 60), bLog: invLog(10, 0.5, 40), prfLog: invLog(10, 1, 40), r1Log: invLog(10, 3, 140), sepLog: invLog(0.2, 0.03, 25), chirp: true };
   bindRange(root, 'r-tau', state, 'tauLog', (v) => `${fmtNum(logMap(v, 0.1, 60), 2)} µs`);
   bindRange(root, 'r-b', state, 'bLog', (v) => `${fmtNum(logMap(v, 0.5, 40), 1)} MHz`);
   bindRange(root, 'r-prf', state, 'prfLog', (v) => `${fmtNum(logMap(v, 1, 40), 1)} kHz`);
@@ -69,7 +69,8 @@ export function render(root, meta) {
     ro('ro-unamb', fmtKm(c.runamb));
     ro('ro-tb', `${c.tb >= 100 ? fmtNum(c.tb, 0) : fmtNum(c.tb, 1)} (${fmtNum(10 * Math.log10(Math.max(1, c.tb)), 1)} dB)`);
     ro('ro-duty', `${fmtNum(c.duty * 100, 2)} %`);
-    ro('ro-state', ok ? (state.chirp ? 'Ayrı görünür ✓' : 'Ayrı (ham) ✓') : 'Tek tepede birleşir ⚠');
+    const ambig = c.ambiguous1 || c.ambiguous2;
+    ro('ro-state', ambig ? 'Belirsiz aralık dışı: katlanmış ⚠' : ok ? (state.chirp ? 'Ayrı görünür ✓' : 'Ayrı (ham) ✓') : 'Tek tepede birleşir ⚠');
 
     // ================= ÜST SOL: PRI / darbe zaman çizelgesi =================
     const T = { x: 24, y: 18, w: 760, h: 232 };

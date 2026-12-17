@@ -292,7 +292,7 @@ function scene4(E) {
     D.roundRect(ctx, 102, yy + 10, 560 * it.v * (0.35 + 0.65 * ep(u, 0.1 + i * 0.2, 0.4 + i * 0.2)), 16, 6); ctx.fillStyle = withAlpha(it.c, 0.82); ctx.fill();
     text(ctx, `${it.s} · ΔR ${it.r}`, 678, yy, { size: 11, family: 'mono', color: it.c, align: 'right' });
   });
-  text(ctx, '*Sıkıştırma sonrası: 100 µs’lik darbe 100× sıkışır, genişliği 0,1 µs olur.', 102, 706, { size: 11, family: 'body', color: 'rgba(205,222,244,0.6)' });
+  text(ctx, '*Sıkıştırma sonrası: 100 µs’lik darbe 1000× sıkışır, genişliği 0,1 µs olur.', 102, 706, { size: 11, family: 'body', color: 'rgba(205,222,244,0.6)' });
 
   // Alt sağ: formüller
   panel(ctx, 804, 466, 716, 260, { fill: 'rgba(8,14,26,0.72)', stroke: withAlpha('#fbbf24', 0.22), r: 18 });

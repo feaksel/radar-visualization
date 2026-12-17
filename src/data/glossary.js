@@ -111,7 +111,7 @@ export const glossary = [
   // 09
   { t: 'AKREP', en: 'AKREP fire control radar family', ch: 9, d: 'ASELSAN’ın atış kontrol radar ailesi: 100-G (kara), 100-N (Ku, 30 km), 300-N (X+Ka, 120 km), AKREP-NI (X CW aydınlatma, 150 km), 1000-G (AESA).' },
   { t: 'AKREP 300-N', en: 'AKREP 300-N', ch: 9, d: 'X+Ka bantlı, 120 km etkinlik menzilli deniz atış kontrol radarı; çift monopulse reflektör anten, CW aydınlatma (ESSM) ve EO paketi.' },
-  { t: 'AKREP-NI', en: 'AKREP-NI illumination radar', ch: 9, d: 'X-bandı sürekli dalga aydınlatma radarı; ESSM’nin tüm modlarını destekler, 150 km; ilk olarak TCG İstanbul’da kullanıldı.' },
+  { t: 'AKREP-NI', en: 'AKREP-NI illumination radar', ch: 9, d: 'X-bandı sürekli dalga aydınlatma radarı; ESSM’nin tüm modlarını destekler, 150 km. ASELSAN Dergi 120’ye göre ilk olarak MİLGEM-5 kapsamında TCG İstanbul’a entegre edildi (ürün broşürü platform adı vermez).' },
   { t: 'ALPER', en: 'ALPER LPI radar family', ch: 9, d: 'ASELSAN’ın düşük yakalanma olasılıklı yüzey/denizaltı radar ailesi: 100-N FMCW, 200-N darbeli LPI, 210-N denizaltı.' },
   { t: 'ALPER 100-N', en: 'ALPER 100-N', ch: 9, d: 'X-bandı, frekans atlamalı FMCW LPI yüzey radarı; 36 deniz mili, 1 mW–1 W seçilebilir çıkış.' },
   { t: 'MURAD 100-A', en: 'MURAD 100 AESA nose radar', ch: 9, d: 'ASELSAN’ın GaN tabanlı AESA burun radarı; alt dizi seviyesinde dijital hüzmeleme, hava-hava/hava-yer modları, SAR/GMTI.' },
