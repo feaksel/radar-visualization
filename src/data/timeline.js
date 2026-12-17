@@ -61,8 +61,8 @@ export const timeline = [
     credit: 'Tarihsel dönüm noktası',
   },
   {
-    year: '2025', title: 'MURAD saha testleri, ÇAFRAD METE', ch: 9, img: null,
-    text: 'ASELSAN’ın 2025 faaliyet raporu MURAD 100-A’nın F-16 Özgür’de GÖKDOĞAN füzesiyle test edildiğini ve Bayraktar Kızılelma üzerinde füze güdümüyle hedef vurduğunu bildirdi. Şirket yıl içinde dört panelli X-bandı AESA radarı ÇAFRAD METE’yi de tanıttı.',
+    year: '2025–26', title: 'MURAD saha testleri, ÇAFRAD METE', ch: 9, img: null,
+    text: 'ASELSAN’ın 2025 faaliyet raporu MURAD 100-A’nın F-16 Özgür’de GÖKDOĞAN füzesiyle test edildiğini ve Bayraktar Kızılelma üzerinde füze güdümüyle hedef vurduğunu bildirdi. Şirketin 2026 tarihli broşüründe dört panelli X-bandı AESA radarı ÇAFRAD METE de ayrı bir ürün olarak listelendi.',
     credit: 'Tarihsel dönüm noktası',
   },
   {
